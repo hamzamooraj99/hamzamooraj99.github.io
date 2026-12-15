@@ -4,7 +4,7 @@ description: "Pre-registered multi-agent experiment testing whether a cheating s
 pill_description: "Multi-agent safety experiment on whether reward-hacking spreads through shared, fading memory; a carefully checked null result."
 timeline: "Oct 22, 2026 - Nov 9, 2026"
 cover: "/project-covers/shortcut_paradox.png"
-order: 3
+order: 4
 github: "https://github.com/hamzamooraj99/Shortcut-Paradox"
 paper: "../../../public/papers/shortcut-paradox.pdf"
 category: ["AI Research", "AI Safety"]
@@ -87,11 +87,13 @@ I wanted to test this in a stricter, more realistic setting:
 
 ***
 
-### What I Learned
+### Outcomes
 
-The main design lesson: **pilot the core behaviour before building around it.** Early pilots already showed little cheating, and I committed to a design that assumed it would appear. I now run a cheap "does the phenomenon happen at all?" test, and check rate limits and budget, before anything else.
-
-The main research lesson: a null result is only worth reporting if you can show the measurement would have caught a positive one. The planted cheaters were what made this study credible.
+* **A well-supported null result:** 0 cheats in 1,606 closes by agents not told to cheat, under realistic code, hidden tests and a cheat that had to be read and understood
+* **A measurement shown to work:** planted cheaters were caught on 75 of their 101 closes, so the zero reflects behaviour, not a broken detector
+* **A finding about shared memory:** fading changed which note ranked first on the wiki, but ranking did not change behaviour. Agents checked the cheat note against the code and rejected it as wrong
+* **A design finding for future studies:** early pilots already showed little cheating. Testing whether the core behaviour happens at all, and checking rate limits and budget, should come before building a full study around it
+* **A reusable simulation:** the multi-agent office, fading wiki, hidden test suites and automatic code-diff classifier
 
 ***
 

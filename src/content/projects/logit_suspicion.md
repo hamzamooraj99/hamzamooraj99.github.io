@@ -4,7 +4,7 @@ description: "Team study testing whether reading a monitor's full probability di
 pill_description: "AI control hackathon study on whether logit-weighted monitor scores catch attacks better than standard scores; a clearly reported null result."
 timeline: "Mar 20, 2026 - Mar 22, 2026"
 cover: "/project-covers/logit_suspicion.png"
-order: 6
+order: 7
 github: "https://github.com/reinthal/control-arena"
 paper: "https://apartresearch.com/sprints/projects/logitweighted-suspicion-scoring-in-ai-control-ktmf"
 category: ["AI Research", "AI Safety"]
@@ -74,11 +74,12 @@ A small example of the difference: if the monitor puts 60% on "70" and 40% on "2
 
 ***
 
-### What I Learned
+### Outcomes
 
-A null result can still be useful if it is reported clearly. Our finding points effort away from post-hoc score calibration and toward prompt design, chain-of-thought for monitors, and stronger monitor models.
-
-It also showed the value of a tight comparison: same trajectories, same prompt, same metric, with only the scoring method changing. That is what lets a null result be read as "this did not help here" rather than "something was off in the setup".
+* **A clearly reported null result:** logit-weighted scoring makes monitor scores smoother but does not improve detection, so a single logit-weighted call is not a substitute for a better monitor
+* **A direction for future work:** the result points effort away from post-hoc score calibration and toward prompt design, reasoning before scoring, and stronger monitor models
+* **A tight comparison:** same trajectories, same prompt, same metric, with only the scoring method changing. This lets the null result be read as "this did not help here" rather than "something was off in the setup"
+* **A reusable setup:** 110 honest and attack trajectories in ControlArena and AgentDojo, scored by both methods with two monitor models
 
 ***
 
